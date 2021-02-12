@@ -6,13 +6,13 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Installation](Installation.md)
 
 ## Configuration
-- [Configuration](Configuration.md)
+- [Configuration](Configuration)
 - [Orders](Orders.md)
 - [Webhooks](Webhooks.md)
 - [Mails](Mails.md)
 
 ## PAYMENT METHODS
-- [Credit Card](CreditCard)
+- [Credit Card](PaymentMethods/CreditCard.md)
 - [Klarna](PaymentMethods/Klarna.md)
 - [Apple Pay](PaymentMethods/ApplePay.md)
 
