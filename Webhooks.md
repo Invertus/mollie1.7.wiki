@@ -15,4 +15,4 @@ However, if you are in a testing or staging environment, please make sure this U
 
 What IPs will the webhook requests be originating from?
 
-If you want to create a whitelist for the IP range of Mollie, please refer to this page: https://help.mollie.com/hc/en-us/articles/213470829
+If you want to create a whitelist for the IP range of Mollie, please refer to this page: [https://help.mollie.com/hc/en-us/articles/213470829](https://help.mollie.com/hc/en-us/articles/213470829)

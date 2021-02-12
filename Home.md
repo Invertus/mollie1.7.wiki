@@ -7,23 +7,17 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 
 ## Configuration
 - [Configuration](Configuration.md)
-
-## Orders
 - [Orders](Orders.md)
-
-## Webhooks
 - [Webhooks](Webhooks.md)
-
-## Mails
 - [Mails](Mails.md)
 
 ## PAYMENT METHODS
 - [Credit Card](PaymentMethods/CreditCard.md)
 - [Klarna](PaymentMethods/Klarna.md)
 - [Apple Pay](PaymentMethods/ApplePay.md)
-- [Bank Transfer](PaymentMethods/ApplePay.md)
 
 # Other available payment methods in the checkout:
+- [Bank Transfer](PaymentMethods/ApplePay.md)
 - [EPS](PaymentMethods/EPS.md)
 - [ING Home'Pay](PaymentMethods/INGHomePay.md)
 - [KBC/CBC Payment button](PaymentMethods/KBC.md)
@@ -34,3 +28,9 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [PayPal](PaymentMethods/PayPal.md)
 - [Carter Bancaires](PaymentMethods/CarterBancaires.md)
 
+## REFUNDS
+- [Full Refunds](Refunds/FullRefunds.md)
+- [Partial Refunds](Refunds/PartialRefunds.md)
+
+## HELP
+- [Help](Help/Troubleshooting.md)
