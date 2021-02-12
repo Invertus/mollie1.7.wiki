@@ -3,34 +3,34 @@ Welcome to the Wiki page of the Prestashop plugin for Mollie.
 Here we will guide you through the need to knows about the plugin for Prestashop.
 
 ## Installation
-- [Installation](Installation.md)
+- [Installation](Installation)
 
 ## Configuration
 - [Configuration](Configuration)
-- [Orders](Orders.md)
-- [Webhooks](Webhooks.md)
-- [Mails](Mails.md)
+- [Orders](Orders)
+- [Webhooks](Webhooks)
+- [Mails](Mails)
 
 ## PAYMENT METHODS
 - [Credit Card](PaymentMethods/CreditCard)
-- [Klarna](PaymentMethods/Klarna.md)
-- [Apple Pay](PaymentMethods/ApplePay.md)
+- [Klarna](Klarna)
+- [Apple Pay](ApplePay)
 
 # Other available payment methods in the checkout:
-- [Bank Transfer](PaymentMethods/ApplePay.md)
-- [EPS](PaymentMethods/EPS.md)
-- [ING Home'Pay](PaymentMethods/INGHomePay.md)
-- [KBC/CBC Payment button](PaymentMethods/KBC.md)
-- [Giropay](PaymentMethods/Giropay.md)
-- [Bancontact](PaymentMethods/Bancontact.md)
-- [iDEAL](PaymentMethods/IDEAL.md)
-- [SOFORT Banking](PaymentMethods/SOFORTBanking.md)
-- [PayPal](PaymentMethods/PayPal.md)
-- [Carter Bancaires](PaymentMethods/CarterBancaires.md)
+- [Bank Transfer](ApplePay)
+- [EPS](EPS)
+- [ING Home'Pay](INGHomePay)
+- [KBC/CBC Payment button](KBC)
+- [Giropay](Giropay)
+- [Bancontact](Bancontact)
+- [iDEAL](IDEAL)
+- [SOFORT Banking](SOFORTBanking)
+- [PayPal](PayPal)
+- [Carter Bancaires](CarterBancaires)
 
 ## REFUNDS
-- [Full Refunds](Refunds/FullRefunds.md)
-- [Partial Refunds](Refunds/PartialRefunds.md)
+- [Full Refunds](FullRefunds)
+- [Partial Refunds](PartialRefunds)
 
 ## HELP
-- [Help](Help/Troubleshooting.md)
+- [Help](Troubleshooting)
