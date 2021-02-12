@@ -12,7 +12,7 @@ Here we will guide you through the need to knows about the plugin for Prestashop
 - [Mails](Mails.md)
 
 ## PAYMENT METHODS
-- [Credit Card](PaymentMethods/CreditCard)
+- [Credit Card](CreditCard)
 - [Klarna](PaymentMethods/Klarna.md)
 - [Apple Pay](PaymentMethods/ApplePay.md)
 
